@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Equipment — Basecamp</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside class="side-nav">
+    <div class="brand">Basecamp</div>
+    <nav>
+      <a href="about.html">About Us</a>
+      <a href="team.html">Our Team</a>
+      <a href="clothing.html">Clothing</a>
+      <a href="equipment.html">Equipment</a>
+      <a href="size-guide.html">Size Guide</a>
+      <a href="safety.html">Safety Information</a>
+      <a href="tips.html">Outdoor Tips & Tricks</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="index.html">Homepage</a>
+    </nav>
+    <div class="nav-footer">© Basecamp</div>
+  </aside>
+
+  <main class="main">
+    <h2>Equipment</h2>
+    <p>Quality gear to support your outdoor adventures.</p>
+
+    <section>
+      <h3>Backpacks</h3>
+      <div class="products">
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=800&q=60">
+          <h4>Summit 40L Pack</h4>
+          <p class="price">$139.00</p>
+          <p>Comfortable carrying system with hydration compatibility.</p>
+          <button class="btn" data-product='{"id":"pack-40","name":"Summit 40L Pack","price":139}'>Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h3>Sunglasses</h3>
+      <div class="products">
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1508182314797-8be86c3b0708?auto=format&fit=crop&w=800&q=60">
+          <h4>Polarized Outdoors</h4>
+          <p class="price">$69.00</p>
+          <p>UV protection and anti-glare lenses for mountain light.</p>
+          <button class="btn" data-product='{"id":"sung-01","name":"Polarized Outdoors","price":69}'>Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h3>Trekking poles</h3>
+      <div class="products">
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1518684079-3f7c8b8b3f5a?auto=format&fit=crop&w=800&q=60">
+          <h4>Carbon Trek Poles</h4>
+          <p class="price">$89.00</p>
+          <p>Adjustable carbon poles, light and sturdy.</p>
+          <button class="btn" data-product='{"id":"poles-01","name":"Carbon Trek Poles","price":89}'>Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h3>Headlamps & Flashlights</h3>
+      <div class="products">
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1499896264930-7b431f2d1c2f?auto=format&fit=crop&w=800&q=60">
+          <h4>TrailHead LED</h4>
+          <p class="price">$39.00</p>
+          <p>Compact headlamp with long battery life.</p>
+          <button class="btn" data-product='{"id":"lamp-01","name":"TrailHead LED","price":39}'>Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h3>Binoculars</h3>
+      <div class="products">
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=800&q=60">
+          <h4>Scout 8x42</h4>
+          <p class="price">$179.00</p>
+          <p>Sharp optics for birding and long-distance viewing.</p>
+          <button class="btn" data-product='{"id":"binoc-01","name":"Scout 8x42","price":179}'>Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h3>Other hiking gear</h3>
+      <div class="products">
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1504609813442-a8924e83b79b?auto=format&fit=crop&w=800&q=60">
+          <h4>Trail Multi-Tool</h4>
+          <p class="price">$34.00</p>
+          <p>Useful multi-tool for emergency repairs on the trail.</p>
+          <button class="btn" data-product='{"id":"tool-01","name":"Trail Multi-Tool","price":34}'>Add to Cart</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/cart.js"></script>
+  <script>document.querySelectorAll('.product .btn').forEach(btn=>btn.addEventListener('click',()=>window.BasecampCart.add(JSON.parse(btn.getAttribute('data-product')))))</script>
+</body>
+</html>

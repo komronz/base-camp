@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact Us — Basecamp</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside class="side-nav">
+    <div class="brand">Basecamp</div>
+    <nav>
+      <a href="about.html">About Us</a>
+      <a href="team.html">Our Team</a>
+      <a href="clothing.html">Clothing</a>
+      <a href="equipment.html">Equipment</a>
+      <a href="size-guide.html">Size Guide</a>
+      <a href="safety.html">Safety Information</a>
+      <a href="tips.html">Outdoor Tips & Tricks</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="index.html">Homepage</a>
+    </nav>
+    <div class="nav-footer">© Basecamp</div>
+  </aside>
+
+  <main class="main">
+    <h2>Contact Us</h2>
+    <p>If you have questions, reach out using the form below or email us directly.</p>
+
+    <form id="contact-form">
+      <label>Name<br><input type="text" name="name" required></label><br><br>
+      <label>Email<br><input type="email" name="email" required></label><br><br>
+      <label>Message<br><textarea name="message" rows="5" required></textarea></label><br><br>
+      <button class="btn primary" type="submit">Send Message</button>
+    </form>
+
+    <section style="margin-top:18px">
+      <h3>Other ways to reach us</h3>
+      <p>Email: <a href="mailto:hello@basecamp.example">hello@basecamp.example</a></p>
+      <p>Phone: +1 (555) 123-4567</p>
+      <p>Social: <a href="#">Instagram</a> • <a href="#">YouTube</a> • <a href="#">Twitter</a></p>
+    </section>
+  </main>
+
+  <script src="js/cart.js"></script>
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Thanks — this site is a demo and form submission is not hooked up. Please email hello@basecamp.example');
+      this.reset();
+    })
+  </script>
+</body>
+</html>

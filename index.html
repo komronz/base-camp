@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Basecamp – Your Hiking Partner</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside class="side-nav">
+    <div class="brand">Basecamp</div>
+    <nav>
+      <a href="about.html">About Us</a>
+      <a href="team.html">Our Team</a>
+      <a href="clothing.html">Clothing</a>
+      <a href="equipment.html">Equipment</a>
+      <a href="size-guide.html">Size Guide</a>
+      <a href="safety.html">Safety Information</a>
+      <a href="tips.html">Outdoor Tips & Tricks</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="index.html">Homepage</a>
+    </nav>
+    <div class="nav-footer">© Basecamp</div>
+  </aside>
+
+  <main class="main">
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>Basecamp – Your Hiking Partner</h1>
+        <p class="subtitle">High-quality clothing &amp; equipment for every adventure</p>
+        <div class="cta">
+          <a class="btn primary" href="clothing.html">Shop Clothing</a>
+          <a class="btn" href="equipment.html">Shop Equipment</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured">
+      <h2>Featured Products</h2>
+      <div class="products">
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=800&q=60" alt="Hiking Boots">
+          <h3>All-Terrain Hiking Boots</h3>
+          <p class="price">$159.00</p>
+          <p class="desc">Durable, waterproof boots built for long hikes.</p>
+          <button class="btn" data-product='{"id":"boot-01","name":"All-Terrain Hiking Boots","price":159}'>Add to Cart</button>
+        </article>
+
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1516594798940-9b0b9b1f2f75?auto=format&fit=crop&w=800&q=60" alt="Backpack">
+          <h3>Trail Backpack 30L</h3>
+          <p class="price">$129.00</p>
+          <p class="desc">Lightweight pack with ergonomic support and rain cover.</p>
+          <button class="btn" data-product='{"id":"pack-01","name":"Trail Backpack 30L","price":129}'>Add to Cart</button>
+        </article>
+
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=60" alt="Jacket">
+          <h3>Weatherproof Jacket</h3>
+          <p class="price">$199.00</p>
+          <p class="desc">Breathable, insulated jacket for year-round use.</p>
+          <button class="btn" data-product='{"id":"jacket-01","name":"Weatherproof Jacket","price":199}'>Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="intro-video">
+      <h2>Introduction</h2>
+      <div class="video-wrap">
+        <!-- 1-minute intro video embed (placeholder) -->
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/aar8tA6Vv9s" title="Basecamp Intro" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section class="mission">
+      <h2>Our Mission</h2>
+      <p>At Basecamp, we craft durable, comfortable, and weather-protective clothing and gear so you can focus on the trail. We test for longevity, fit, and performance in real outdoor conditions.</p>
+    </section>
+  </main>
+
+  <script src="js/cart.js"></script>
+  <script>
+    document.querySelectorAll('.product .btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const p = JSON.parse(btn.getAttribute('data-product'))
+        window.BasecampCart.add(p)
+      })
+    })
+  </script>
+</body>
+</html>
